@@ -1,16 +1,68 @@
-# React + Vite
+# 🎯 Pro-Flow To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sophisticated, high-performance To-Do application built with React, Vite, and Tailwind CSS. Designed for maximum productivity and visual excellence.
 
-Currently, two official plugins are available:
+🚀 **Live Demo:** [to-do-list-amber-rho.vercel.app](https://to-do-list-amber-rho.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **✅ Smart Task Management**: Effortlessly create, edit, and track your tasks.
+- **⏱️ Focus Timer**: Built-in Pomodoro-style timer to keep you in the zone.
+- **🗺️ Eisenhower Matrix**: Visualize task priority with a classic 4-quadrant system.
+- **📊 Analytics Dashboard**: Track your productivity trends with visual reports.
+- **📅 Time Blocking**: Plan your day with structured time slots.
+- **🎨 Premium UI**: Glassmorphism effects, smooth animations, and a responsive dark/light theme.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend**: React 18
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Animations**: Framer Motion (if applicable, otherwise CSS transitions)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/haroon2109/To-Do-list.git
+   cd To-Do-list
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+Built with ❤️ by [Haroon](https://github.com/haroon2109)
